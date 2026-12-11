@@ -1,58 +1,162 @@
-<h1 align="center">Hi 👋, I'm Henrique Oliveira</h1>
+<div align="center">
 
-<p>A passionate developer with a love for building meaningful software solutions. I enjoy working across different tech stacks and collaborating with the community to create applications that make a difference.</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=henriqueoliveira29"><img src="https://www.gitskins.com/api/readme-reference/hero?username=henriqueoliveira29&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Henrique Oliveira profile banner" /></a>
 
-<hr>
+<br/>
 
-<h2>🛠️ What I'm Into</h2>
-<p>I'm particularly interested in full-stack development, with hands-on experience in:</p>
-<ul>
-    <li><strong>Backend Development</strong>: Building robust APIs and services</li>
-    <li><strong>Frontend Development</strong>: JavaScript, creating engaging user interfaces</li>
-    <li><strong>Problem Solving</strong>: From concept to deployment, I love the entire development journey</li>
-</ul>
-<hr>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Frontend%20or%20full-stack%20engineer;Building%20with%20C%23%20%C2%B7%20TypeScript%20%C2%B7%20JavaScript;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
 
-<h2>📂 Current Project: Reading Community App</h2>
+<br/>
 
-<p>I'm building a vibrant community platform for book enthusiasts. Over the past year, I've developed a daily reading habit that has evolved into a passion. While platforms like Goodreads exist, I believe there's room for something better—a space where readers can genuinely connect, share their thoughts, and engage in meaningful discussions about the books they love.</p>
+<a href="https://github.com/henriqueoliveira29"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
 
-<p><strong>My Vision:</strong> A social media platform specifically designed for readers, with an emphasis on community engagement and discussion rather than just book discovery.</p>
+<br/><br/>
 
-<h3>Project Goals:</h3>
-<p>This project is my opportunity to master the complete software development lifecycle:</p>
-<ol>
-    <li><strong>Build a Robust Backend</strong> - Implement industry best practices to create a secure, high-performance, and maintainable API</li>
-    <li><strong>Design an Intuitive UI</strong> - Craft a clean, accessible, and user-friendly interface that encourages community interaction</li>
-    <li><strong>Set Up CI/CD Pipeline</strong> - Establish automated testing and deployment workflows to streamline the release process</li>
-    <li><strong>Deploy to Production</strong> - Host the application on my Raspberry Pi server and configure it for real-world usage</li>
-    <li><strong>Master DevOps & Infrastructure</strong> - Learn and implement modern technologies including VPNs, firewalls, server management, and security best practices to safely expose the application to the world</li>
-    <li><strong>Have Fun!</strong> - Most importantly, enjoy the learning journey and the satisfaction of building something meaningful 🚀</li>
-</ol>
-<hr>
+<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/10_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="10 followers" />
 
-<h2>🤝 Let's Collaborate</h2>
-<p>I'm always open to:</p>
-<ul>
-    <li>Contributing to open-source projects</li>
-    <li>Collaborating on interesting ideas</li>
-    <li>Discussing software architecture and best practices</li>
-    <li>Helping others learn and grow in their development journey</li>
-</ul>
-<hr>
-
-<h2>💡 What Drives Me</h2>
-<p>I believe in writing clean, maintainable code and creating solutions that are not just functional but also thoughtful. I'm passionate about continuous learning and staying updated with modern development practices.</p>
-<hr>
-
-<h2>📫 Get In Touch</h2>
-
-<p>Feel free to explore my projects, open issues, submit PRs, or reach out if you'd like to collaborate. Whether it's feedback, ideas, or just a chat about tech—I'm always happy to connect!</p>
-
-<h3 align="left">Connect with me:</h3>
-<div> 
-  <a href="mailto:henrique.hlo19@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/henrique-oliveira-9a4263222/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
 
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=henriqueoliveira29&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
+## ⚡ whoami
+
+```typescript
+const henriqueoliveira29: Developer = {
+  name:      "Henrique Oliveira",
+  role:      "Frontend or full-stack engineer",
+  location:  "Building from the open web",
+  currently: "building in public",
+  stack:     ["C#", "TypeScript", "JavaScript", "Python", "Kotlin", "Go"],
+  mantra:    "Make useful things, then make them delightful 🚀",
+};
+```
+
+> Frontend or full-stack engineer
+> 
+> **Collaborations welcome when they are meaningful 🤝**
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=henriqueoliveira29&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## ⚔️ Tech Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cs%2Ctypescript%2Cjavascript%2Cpython%2Ckotlin%2Cgo%2Cdart%2Chtml&perline=8&theme=dark" alt="Tech stack" />
+
+<br/><br/>
+
+**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
+
+<img src="https://img.shields.io/badge/C%23-7355dd?style=for-the-badge&amp;labelColor=0d1117" alt="C#" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-A97BFF?style=for-the-badge&amp;labelColor=0d1117" alt="Kotlin" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;labelColor=0d1117" alt="Go" /> <img src="https://img.shields.io/badge/Dart-00B4AB?style=for-the-badge&amp;labelColor=0d1117" alt="Dart" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=henriqueoliveira29&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🌌 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**microservices-go-starter**
+
+A featured build from this profile.
+
+`Python` · `0 stars`
+
+<a href="https://github.com/HenriqueOliveira29/microservices-go-starter"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**CliToDoList**
+
+A featured build from this profile.
+
+`Go` · `0 stars`
+
+<a href="https://github.com/HenriqueOliveira29/CliToDoList"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Restaurant**
+
+A featured build from this profile.
+
+`C#` · `0 stars`
+
+<a href="https://github.com/HenriqueOliveira29/Restaurant"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**WebGeo**
+
+A featured build from this profile.
+
+`C#` · `0 stars`
+
+<a href="https://github.com/HenriqueOliveira29/WebGeo"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
+
+<br/>
+
+- **ReadingCommunity** — Featured work · <a href="https://github.com/HenriqueOliveira29/ReadingCommunity"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+- **ChatWeb** — Featured work · <a href="https://github.com/HenriqueOliveira29/ChatWeb"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</details>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=henriqueoliveira29&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://www.gitskins.com/api/section/stats?username=henriqueoliveira29&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
+
+<br/>
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=henriqueoliveira29&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=henriqueoliveira29&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=henriqueoliveira29&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F68897798%3Fu%3D5ec3511b7231560d58cf7f683c8f3a0ce3acff95%26v%3D4" alt="henriqueoliveira29 heatmap visual" />
+</p>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=henriqueoliveira29&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🏆 Beyond the Code
+
+* 🧠 **Profile signal:** 49 contributions in the last year
+* 🚀 **Builder energy:** 24 public repositories
+* ⭐ **Community signal:** 8 stars across featured work
+* 🗣️ **Open to:** interesting collaborations and useful products
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=henriqueoliveira29&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+<div align="center">
+
+## 🤝 Let's Build Something Meaningful
+
+I build useful software and enjoy turning ambitious ideas into working products.
+
+<a href="https://github.com/henriqueoliveira29"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
+
+<br/><br/>
+
+***⭐ From [Henrique Oliveira](https://github.com/henriqueoliveira29) · built with code, AI & a little chaos 😈***
+
+</div>
