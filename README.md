@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=henriqueoliveira29"><img src="https://www.gitskins.com/api/readme-reference/hero?username=henriqueoliveira29&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Henrique Oliveira profile banner" /></a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=henriqueoliveira29"><img src="https://www.gitskins.com/api/readme-reference/hero?username=henriqueoliveira29&theme=neon&role=Software%20Engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Henrique Oliveira profile banner" /></a>
 
 <br/>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Frontend%20or%20full-stack%20engineer;Building%20with%20C%23%20%C2%B7%20TypeScript%20%C2%B7%20JavaScript;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Software%20Engineer;FSoftware%20Engineer;Building%20with%20C%23%20%C2%B7%20Go%20TypeScript%20%C2%B7%20JavaScript;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
 
 <br/>
 
@@ -23,15 +23,15 @@
 ```typescript
 const henriqueoliveira29: Developer = {
   name:      "Henrique Oliveira",
-  role:      "Frontend or full-stack engineer",
+  role:      "Software Engineer",
   location:  "Building from the open web",
   currently: "building in public",
-  stack:     ["C#", "TypeScript", "JavaScript", "Python", "Kotlin", "Go"],
+  stack:     ["C#", "Go", "TypeScript", "JavaScript", "Python", "Kotlin"],
   mantra:    "Make useful things, then make them delightful 🚀",
 };
 ```
 
-> Frontend or full-stack engineer
+> Software Engineer
 > 
 > **Collaborations welcome when they are meaningful 🤝**
 
@@ -47,7 +47,7 @@ const henriqueoliveira29: Developer = {
 
 **🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
 
-<img src="https://img.shields.io/badge/C%23-7355dd?style=for-the-badge&amp;labelColor=0d1117" alt="C#" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-A97BFF?style=for-the-badge&amp;labelColor=0d1117" alt="Kotlin" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;labelColor=0d1117" alt="Go" /> <img src="https://img.shields.io/badge/Dart-00B4AB?style=for-the-badge&amp;labelColor=0d1117" alt="Dart" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" />
+<img src="https://img.shields.io/badge/C%23-7355dd?style=for-the-badge&amp;labelColor=0d1117" alt="C#" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;labelColor=0d1117" alt="Go" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-A97BFF?style=for-the-badge&amp;labelColor=0d1117" alt="Kotlin" /> <img src="https://img.shields.io/badge/Dart-00B4AB?style=for-the-badge&amp;labelColor=0d1117" alt="Dart" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" />
 
 </div>
 
